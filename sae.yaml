@@ -1,0 +1,41 @@
+# Project-specific, minimal SAE V3.5 adoption; no package is required.
+sae_version: "3.5"
+project:
+  repository: "JohnnyZPiggy/AgenticScaling"
+  name: "AgenticScaling"
+  package: null
+  scientific_goal: "Extend Grabisch's cooperative-game interaction theory to scaling agentic systems"
+framework:
+  repository: "JohnnyZPiggy/SAE-Framework"
+  commit_sha: "711f4a113b0b9c8cd0ffc96b74c809d0130626b2"
+  adoption: "minimal_reference"
+  entrypoint: ".sae/README.md"
+roles:
+  scientist: "human"
+  architect: "claude"
+  mentor: "claude_architect"
+  mathematician: "gpt"
+  engineer: "codex"
+  literature_engineer: "antigravity"
+  mathematician_may_review_or_merge: false
+simplicity:
+  dispatch_requires: ["definition_of_done", "size_budget", "required_tests", "not_required"]
+  size_budgets_net_lines: {S: 50, M: 200, L: 500}
+  stop_when_over_budget_factor: 1.5
+  review_outcomes: ["ACCEPTED", "REQUEST_CHANGES", "REQUEST_SIMPLIFY"]
+  evidence_file_caps: {docs: 0, code: 3, compute: 10}
+collaboration:
+  task_hub: "github_issues"
+  review_hub: "github_pull_requests"
+  status_issue: 2
+  actions_enabled: false
+  hosted_ci_required: false
+  engineer_may_merge: false
+  scheduled_agents_enabled: false
+experiments:
+  devices: ["cpu"]
+  new_billing_requires_explicit_user_approval: true
+workflow:
+  modes: ["EXPLORE", "VALIDATE"]
+  max_self_repair_attempts_per_failure_class: 3
+  task_timeout_required: true
