@@ -10,7 +10,7 @@ How do coalition interactions determine the change in aggregate agentic-system p
 
 We start with finite cooperative games and investigate the minimal extension to sequences of growing games. We distinguish classical identities, conjectures, proved results, and empirical observations. Agent count, task, protocol and resource budget must be specified before comparing systems.
 
-## Initial research plan
+## Research program V0.1
 
 | Phase | Focus | Status |
 |---|---|---|
@@ -23,14 +23,14 @@ See [research plan](docs/RESEARCH_PLAN.md), [notation](theory/NOTATION.md), [fou
 
 ## SAE research workflow
 
-The project uses [SAE-Framework](https://github.com/JohnnyZPiggy/SAE-Framework) at a fixed commit. The Scientist sets the problem; the Architect coordinates and checks results; the Mathematician develops proofs and counterexamples; Engineers support literature and independent checks. See [AGENTS.md](AGENTS.md), [SAE reference](.sae/README.md), and [agent startup prompts](docs/AGENT_START.md).
+The project retains its pinned [SAE-Framework](https://github.com/JohnnyZPiggy/SAE-Framework) reference but uses a lightweight **SAS two-role research collaboration**. The human Scientist sets direction; the [Architect](docs/ROLE_ARCHITECT.md) dispatches, independently verifies and integrates research; the [Mathematician](docs/ROLE_MATHEMATICIAN.md) develops proofs, counterexamples and focused literature results. See [AGENTS.md](AGENTS.md), [startup prompts](docs/AGENT_START.md), and [24-hour trial commands](docs/SCHEDULED_TRIAL.md). No separate Engineer roles.
 
 - [Research charter #1](https://github.com/JohnnyZPiggy/AgenticScaling/issues/1)
 - [Live coordination #2](https://github.com/JohnnyZPiggy/AgenticScaling/issues/2)
 - [Literature tasks #3](https://github.com/JohnnyZPiggy/AgenticScaling/issues/3) and [#4](https://github.com/JohnnyZPiggy/AgenticScaling/issues/4)
 - [First math problem #5](https://github.com/JohnnyZPiggy/AgenticScaling/issues/5)
 
-No software package, large-scale experiments or scheduled agents are required to begin. This is a research workspace, not evidence that a new scaling theory has already been established.
+No software package or large-scale experiments are required. Manual operation is available; a bounded 24-hour trial is optional and must be activated by the Scientist. This is a research workspace, not evidence that a new scaling theory has already been established.
 
 ## License and sources
 
