@@ -13,10 +13,8 @@ framework:
 roles:
   scientist: "human"
   architect: "claude"
-  mentor: "claude_architect"
   mathematician: "gpt"
-  engineer: "codex"
-  literature_engineer: "antigravity"
+  active_ai_roles: ["architect", "mathematician"]
   mathematician_may_review_or_merge: false
 simplicity:
   dispatch_requires: ["definition_of_done", "size_budget", "required_tests", "not_required"]
@@ -30,8 +28,18 @@ collaboration:
   status_issue: 2
   actions_enabled: false
   hosted_ci_required: false
-  engineer_may_merge: false
-  scheduled_agents_enabled: false
+  mathematician_may_merge: false
+  max_active_research_issues: 1
+  scheduled_agents_enabled: false # instructions only; external tasks must be activated by Scientist
+  proposed_trial:
+    timezone: "Europe/Zurich"
+    duration_hours: 24
+    architect_minute: 10
+    mathematician_minute: 20
+    occurrences_per_role: 24
+    requires_same_hour_start: true
+    allow_overlap: false
+    auto_extend: false
 experiments:
   devices: ["cpu"]
   new_billing_requires_explicit_user_approval: true
